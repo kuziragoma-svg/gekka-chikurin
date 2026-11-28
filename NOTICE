@@ -1,0 +1,36 @@
+NOTICE
+
+月下竹林 ‐Moonlight Through Bamboo‐ は、Maksymilian Dendura (Noniv) による
+WebGPU デモ "Abyssal Garden"（https://github.com/Noniv/abyssal-garden）を
+起点とする派生作品です。本作は同デモの再現から始まり、その構造とアプローチを
+受け継いでいます。
+
+This game is a derivative work based on the WebGPU demo "Abyssal Garden" by
+Maksymilian Dendura (Noniv). The original work is licensed under the MIT
+License, reproduced in full below. This license applies to the original work;
+it does not by itself place the derivative portions of this project under the
+MIT License.
+
+---
+
+MIT License
+
+Copyright (c) 2026 Maksymilian Dendura
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
